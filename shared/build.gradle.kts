@@ -23,7 +23,7 @@ kotlin {
         iosTarget.binaries.framework {
             export(libs.androidx.lifecycle.viewmodel)
             baseName = "Shared"
-            isStatic = true
+            isStatic = false
         }
     }
     
