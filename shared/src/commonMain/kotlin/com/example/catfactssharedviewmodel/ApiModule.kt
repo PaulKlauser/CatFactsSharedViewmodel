@@ -1,6 +1,5 @@
 package com.example.catfactssharedviewmodel
 
-import com.example.catfactssharedviewmodel.catfact.CatFactRepository
 import de.jensklingenberg.ktorfit.Ktorfit
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
@@ -26,8 +25,5 @@ val apiModule = module {
     }
     single {
         get<Ktorfit>().createCatFactService()
-    }
-    single {
-        CatFactRepository(get())
     }
 }
