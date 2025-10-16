@@ -7,7 +7,8 @@ class KoinInitializer {
         org.koin.core.context.startKoin {
             modules(
                 catFactScreenViewModelModule,
-                apiModule
+                apiModule,
+                dataModule,
             )
         }
     }
